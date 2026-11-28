@@ -1,79 +1,241 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="High-end residential garden maintenance, tree pruning, planting & specialist hedge work in Auckland since 2013." />
+  <meta name="description" content="Three Leaves Garden Services — garden renovation, planting and maintenance across Auckland. Careful, considered garden work by Solomon Mortimer." />
+  <meta name="theme-color" content="#0e0e0e" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <title>Three Leaves Gardens | High-End Garden Maintenance in Auckland</title>
+  <title>Three Leaves Garden Services | Garden Renovation &amp; Maintenance, Auckland</title>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="header-inner">
-      <div class="logo-container">
-        <h1 class="logo-main">THREE LEAVES GARDENS</h1>
-        <p class="logo-sub">GARDEN MAINTENANCE & DESIGN</p>
-      </div>
+      <a class="logo-container" href="#top" aria-label="Three Leaves Garden Services — home">
+        <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
+          <path class="stem" d="M6 96C22 78 40 60 58 44" />
+          <path d="M58 44C62 26 74 10 94 4c-2 20-14 34-36 40Z" />
+          <path d="M40 60C26 52 14 36 12 16c18 4 30 20 28 44Z" />
+          <path d="M50 52c12-2 28 2 42 14-16 6-34 2-42-14Z" />
+        </svg>
+        <span class="logo-text">
+          <span class="logo-main">Three Leaves</span>
+          <span class="logo-sub">Garden Services</span>
+        </span>
+      </a>
+
+      <nav class="main-nav-minimal" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gardens</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
     </div>
-    <nav class="main-nav-minimal">
-      <a href="/">Home</a>
-      <a href="/services.html">Services</a>
-      <a href="/about.html">About</a>
-      <a href="/contact.html">Contact</a>
-    </nav>
   </header>
 
-  <main>
-    <section class="hero-split">
-      <div class="container hero-split-container">
-        <div class="hero-text">
-          <h1>Auckland-based Garden<br>Maintenance & Design</h1>
-          <p>Contact Solomon on <a href="tel:0210000000">021 000 0000</a> or <a href="mailto:hello@threeleavesgardens.co.nz">hello@threeleavesgardens.co.nz</a></p>
-          <div class="hero-cta">
-            <a href="/contact.html" class="btn btn-primary">Get in touch</a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <!-- Make sure your photo is uploaded to GitHub and named garden-hero.jpg -->
-          <img src="/garden-hero.jpg" alt="Beautifully maintained garden" />
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="/garden-hero.jpg" alt="A lawn running down to the water, framed by clipped hedges, mature planting and a vine-covered pergola" width="1456" height="1000" fetchpriority="high" />
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Auckland · Renovation · Planting · Maintenance</p>
+        <h1>Gardens brought<br />back to <em>their best.</em></h1>
+        <p class="hero-lede">
+          Considered garden work for Auckland homes that deserve more than a
+          fortnightly tidy-up. Renovation, planting and ongoing maintenance, done properly.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-light">Request a visit</a>
+          <a href="tel:+642040646797" class="btn btn-outline-light">020 4064 6797</a>
         </div>
       </div>
     </section>
 
-    <!-- The rest of your sections (Services, About, etc.) can follow below -->
-    <section class="section section-alt">
-        <div class="container text-center">
-            <span class="eyebrow">Our Expertise</span>
-            <h2>Specialist Care for Your Space</h2>
-            <p>From precision hedge work to seasonal planting, we bring expert horticultural knowledge to every project.</p>
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What we do</span>
+          <h2>Three things, done well</h2>
+          <p class="section-lede">
+            The service list is short so the standard stays high. Every job starts with a
+            walk round the garden and an honest opinion about what it actually needs.
+          </p>
         </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Renovation</h3>
+            <p>Bringing overgrown or neglected gardens back into shape — clearing, restructuring, and resetting the bones of the space.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Planting</h3>
+            <p>Borders, beds and containers planted for succession and year-round structure, chosen for your soil, aspect and climate.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Maintenance</h3>
+            <p>Regular visits that keep the garden at its peak — pruning, weeding, feeding, and the small jobs that make the difference.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The gardens</span>
+          <h2>A few we look after</h2>
+          <p class="section-lede">
+            Coastal lawns, formal structure, relaxed native planting — a sample of the
+            gardens on our books around Auckland.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item gallery-item--wide">
+            <img src="/garden-01.jpg" alt="Lawn leading down to the harbour with clipped hedges and a pergola" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="/garden-02.jpg" alt="Formal hedging and structured planting" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="/garden-03.jpg" alt="Mixed border with layered seasonal planting" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="/garden-04.jpg" alt="Native planting beside a garden path" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="/garden-05.jpg" alt="Container planting on a paved terrace" loading="lazy" />
+          </figure>
+          <figure class="gallery-item gallery-item--wide">
+            <img src="/garden-06.jpg" alt="Established garden with mature trees and lawn" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="eyebrow">About</span>
+          <h2>Solomon Mortimer</h2>
+          <p>
+            Three Leaves Garden Services is run by Solomon Mortimer — one pair of hands,
+            one standard, and no rotating crew of strangers in your garden.
+          </p>
+          <p>
+            The approach is simple: work with what's already growing before suggesting
+            anything new, and leave the garden better every single visit.
+          </p>
+          <ul class="checklist">
+            <li>Direct contact with the person doing the work</li>
+            <li>Fixed pricing agreed before work starts</li>
+            <li>Green waste removed and composted</li>
+          </ul>
+        </div>
+
+        <dl class="stats">
+          <div class="stat">
+            <dt>Services</dt>
+            <dd>3</dd>
+          </div>
+          <div class="stat">
+            <dt>Point of contact</dt>
+            <dd>1</dd>
+          </div>
+          <div class="stat">
+            <dt>Green waste recycled</dt>
+            <dd>100%</dd>
+          </div>
+          <div class="stat">
+            <dt>Initial visit</dt>
+            <dd>Free</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section contact-band" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Get in touch</span>
+          <h2>Start with a walk round the garden</h2>
+          <p class="section-lede">
+            No charge, no obligation — just a look at what you've got and an honest plan
+            for what it needs.
+          </p>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+642040646797">020 4064 6797</a>
+            <span class="contact-alt">+64 20 4064 6797</span>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Email</span>
+            <a href="mailto:threeleavesgardens@gmail.com">threeleavesgardens@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="contact-label">Area</span>
+            <span>Auckland, New Zealand</span>
+          </div>
+          <div class="contact-actions">
+            <a href="tel:+642040646797" class="btn btn-primary">Call Solomon</a>
+            <a href="mailto:threeleavesgardens@gmail.com" class="btn btn-ghost">Send an email</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="footer-logo">🌿 Three Leaves Gardens</span>
-        <p>High-end residential garden maintenance, tree pruning, planting & specialist hedge work since 2013.</p>
+        <span class="footer-logo">Three Leaves Garden Services</span>
+        <p>Garden renovation, planting and maintenance across Auckland. Considered work, done properly.</p>
       </div>
+
       <div class="footer-contact">
-        <p><strong>Contact</strong></p>
-        <p>📍 Auckland, New Zealand</p>
-        <p>📞 021 000 0000</p>
-        <p>✉️ hello@threeleavesgardens.co.nz</p>
+        <p class="footer-heading">Contact</p>
+        <p>Solomon Mortimer</p>
+        <p><a href="tel:+642040646797">020 4064 6797</a></p>
+        <p><a href="mailto:threeleavesgardens@gmail.com">threeleavesgardens@gmail.com</a></p>
+        <p>Auckland, New Zealand</p>
       </div>
-      <div class="footer-nav">
-        <p><strong>Pages</strong></p>
-        <p><a href="/">Home</a></p>
-        <p><a href="/services.html">Services</a></p>
-        <p><a href="/about.html">About</a></p>
-        <p><a href="/contact.html">Contact</a></p>
-      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-heading">Sections</p>
+        <p><a href="#services">Services</a></p>
+        <p><a href="#gallery">Gardens</a></p>
+        <p><a href="#about">About</a></p>
+        <p><a href="#contact">Contact</a></p>
+      </nav>
     </div>
+
     <div class="footer-bottom">
-      <p>&copy; 2026 Three Leaves Gardens. All rights reserved.</p>
+      <p>&copy; 2026 Three Leaves Garden Services. All rights reserved.</p>
     </div>
   </footer>
+
+  <script>
+    document.querySelectorAll('.gallery-item img').forEach(function (img) {
+      img.addEventListener('error', function () {
+        img.closest('.gallery-item').classList.add('is-empty');
+      });
+    });
+  </script>
 </body>
 </html>
