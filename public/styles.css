@@ -105,8 +105,6 @@ body {
   object-fit: cover;
 }
 
-/* quiet placeholder if the photo hasn't been dropped in yet */
-.hero.is-empty .hero-photo { opacity: 0; }
 
 .hero-logo {
   position: absolute;
