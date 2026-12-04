@@ -105,23 +105,9 @@ body {
   object-fit: cover;
 }
 
+/* ---- Logo overlay ------------------------------------------------------- */
 
-.hero-logo {
-  position: absolute;
-  top: 7%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 24%;
-  max-width: 300px;
-  height: auto;
-  color: var(--logo-ink);
-  opacity: 0.62;
-  pointer-events: none;
-}
-
-/* if you swap in your own logo file instead of the inline SVG */
 .hero-logo-img {
- .hero-logo-img {
   position: absolute;
   top: 7%;
   left: 50%;
@@ -131,7 +117,6 @@ body {
   height: auto;
   opacity: 0.7;
   pointer-events: none;
-
 }
 
 /* ---- Footer ------------------------------------------------------------- */
@@ -171,6 +156,11 @@ body {
   .site-footer { padding-inline: 1.25rem; }
   .site-nav { gap: 0.7rem; }
   .dot { width: 4px; height: 4px; }
+
+  .hero-logo-img {
+    width: 34%;
+    opacity: 0.85;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
