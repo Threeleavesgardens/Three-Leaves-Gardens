@@ -3,9 +3,9 @@
    ========================================================================== */
 
 :root {
-  --page-bg: #8a8a8a;          /* grey backdrop */
-  --cream: #f3f0e6;            /* title / nav / footer text */
-  --photo-max: 1216px;         /* photo width on large screens */
+  --page-bg: #e2e3d5;          /* grey backdrop */
+  --cream: #134719;            /* title / nav / footer text */
+  --photo-max: 900px;         /* photo width on large screens */
     --serif: "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
 
 }
